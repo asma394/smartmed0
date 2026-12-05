@@ -7,7 +7,7 @@ import User from "@/models/User";
 import DoctorProfile from "@/models/DoctorProfile";
 import DoctorSchedule from "@/models/DoctorSchedule";
 import Appointment from "@/models/Appointment";
-
+import "@/models/Specialty";
 function timeToMinutes(time: string) {
   const [hours, minutes] = time.split(":").map(Number);
   return hours * 60 + minutes;
